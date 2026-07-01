@@ -79,7 +79,7 @@ Each record in the dataset represents a loan applicant with attributes describin
 ## Machine Learning Approach
 
 - **Problem Type:** Binary Classification  
-- **Model Used:** Logistic Regression  
+- **Model Used:** Logistic Regression , KNN, NaiveBayes Classifier
 - **Preprocessing Steps:**
   - One-Hot Encoding for categorical variables  
   - Feature Scaling using StandardScaler  
