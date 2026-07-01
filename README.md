@@ -153,6 +153,4 @@ Model artifacts loaded at runtime for inference
 
 📧 Email: aaghararavi@gmail.com
 
-🐙 GitHub: https://github.com/raviaghara007
-
 🔗 LinkedIn: https://www.linkedin.com/in/raviaghara07/
